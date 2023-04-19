@@ -4,3 +4,6 @@
 
 ### Firma ontwerp van Thomas
 ![image](https://user-images.githubusercontent.com/60781257/232759802-37218943-85e3-4419-8724-42c4b79bb1db.png)
+
+### Inspo
+<img width="744" alt="Screenshot 2023-04-19 at 11 39 21" src="https://user-images.githubusercontent.com/60781257/233035551-176a58c0-627a-46ae-8b2c-0a1ffc1d2544.png">
