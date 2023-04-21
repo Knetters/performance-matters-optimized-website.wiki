@@ -10,3 +10,7 @@
 
 ## Bouwen
 ![image](https://user-images.githubusercontent.com/60781257/233391326-c3946cb4-2823-419d-8a4e-f6a4007eaad1.png)
+
+### Firma ontwerp mengsel
+<img width="811" alt="Schermafbeelding 2023-04-21 om 10 49 19" src="https://user-images.githubusercontent.com/112857444/233591463-d92687f7-ced2-47d4-a38e-6fd2e1042a5d.png">
+
