@@ -6,13 +6,13 @@
 <img width="744" alt="Screenshot 2023-04-19 at 11 39 21" src="https://user-images.githubusercontent.com/60781257/233035551-176a58c0-627a-46ae-8b2c-0a1ffc1d2544.png">
 
 ## Ontwerpen
+### Firma ontwerp mengsel
+<img width="811" alt="Schermafbeelding 2023-04-21 om 10 49 19" src="https://user-images.githubusercontent.com/112857444/233591463-d92687f7-ced2-47d4-a38e-6fd2e1042a5d.png">
 
 ## Bouwen
+### Layout
+<img width="1440" alt="Screenshot 2023-04-21 at 12 50 09" src="https://user-images.githubusercontent.com/60781257/233618274-9379e605-6080-491c-ac4d-a7e6c28f09a6.png">
 
 ## Testen
 
 ## Integreren
-
-### Firma ontwerp mengsel
-<img width="811" alt="Schermafbeelding 2023-04-21 om 10 49 19" src="https://user-images.githubusercontent.com/112857444/233591463-d92687f7-ced2-47d4-a38e-6fd2e1042a5d.png">
-
