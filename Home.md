@@ -9,6 +9,11 @@
 ### Firma ontwerp mengsel
 <img width="811" alt="Schermafbeelding 2023-04-21 om 10 49 19" src="https://user-images.githubusercontent.com/112857444/233591463-d92687f7-ced2-47d4-a38e-6fd2e1042a5d.png">
 
+<img width="691" alt="Schermafbeelding 2023-04-25 om 15 45 37" src="https://user-images.githubusercontent.com/112857444/234296694-a4518045-213d-460e-8884-3444c51b2dec.png">
+
+<img width="682" alt="Schermafbeelding 2023-04-25 om 15 45 27" src="https://user-images.githubusercontent.com/112857444/234296712-e85e0f74-b273-4385-9ef3-bc79bbcc8788.png">
+
+
 ## Bouwen
 ### Layout
 <img width="1440" alt="Screenshot 2023-04-21 at 12 50 09" src="https://user-images.githubusercontent.com/60781257/233618274-9379e605-6080-491c-ac4d-a7e6c28f09a6.png">
