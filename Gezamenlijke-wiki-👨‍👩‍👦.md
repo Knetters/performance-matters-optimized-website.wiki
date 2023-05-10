@@ -59,6 +59,7 @@ De onderstaande ideeën zijn daaruit gekomen en hiermee zijn wij uiteindelijk de
 
 <img width="1005" alt="Schermafbeelding 2023-05-10 om 11 59 48" src="https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/202761e6-9d86-44da-9f6c-1feaf9faa4d6">
 
+### Living styleguide
 Tijdens het ontwerpen hebben we bepaalde afspraken gemaakt. Zo schrijven we een button voluit in een class in de plaats van btn. We gebruiken sections in de plaats van articles en we hebben kleuren afgesproken met elkaar. Dit hebben we vast gelegd in een [living styleguide](https://rich-gray-barnacle-slip.cyclic.app/styleguide). Hiermee kunnen we directe code kopiëren voor de website en is het voor iedereen duidelijk.
 
 ## Bouwen
