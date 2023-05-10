@@ -62,5 +62,3 @@ We hebben in één branch gewerkt. Omdat we meestal allemaal in een eigen partia
 ## Testen
 Tijdens het posten is er een hoop getest. In eerste instantie kwam de nieuwe data niet goed binnen. Ook moest je alle data die gevraagd wordt pushen. Ook als je die data niet wil opslaan. Voor het toevoegen van een speler heb je niet altijd een vraag en een antwoord als je alleen maar een nieuwe speler wil toevoegen.
 ![image](https://user-images.githubusercontent.com/60781257/234695708-a39c1ead-9a30-4be7-a1e3-b39f725bb977.png)
-
-Doormiddel van [Cyclic](https://app.cyclic.sh/#/ ) wordt `npm start` in de serveromgeving uitgevoerd en kan je de website bekijken!
