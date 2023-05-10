@@ -40,6 +40,13 @@ const [data1, data2, data3, data4, data5] = await Promise.all(urls.map(fetchJson
 const data = {data1, data2, data3, data4, data5};
 ```
 Op deze manier kan je meerdere API's gebruiken en wacht de server tot dat alle data geladen is voordat die wordt meegestuurd naar de view.
+
+Tijdens het posten van de spelers liepen we tegen een probleem aan. Elke keer als je een speler postte werd de data niet ververst en kon je de nieuwe speler niet zien tot dat je de server opnieuw opstartte. Dit was natuurlijk een beetje vervelend. Dit is uiteindelijk wel opgelost. In de post route maak de nieuwe ververste data aan en die stuur je mee in de view wanneer je terug gestuurd wordt naar de pagina nadat je gepost hebt. Het is een variatie op de eerdere methode:
+```
+// Fetch the updated data from the API
+const [newData1, newData2, newData3, newData4, newData5] = await Promise.all(urls.map(fetchJson));
+const newData = { data1: newData1, data2: newData2, data3: newData3, data4: newData4, data5: newData5 };
+```
 ## Testen
 
 ## Integreren
