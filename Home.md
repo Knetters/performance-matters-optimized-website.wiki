@@ -55,9 +55,11 @@ In de teams pagina zit een hoop neppe data. Dingen zoals de win-loss ratio en de
 
 ### Active page
 Als kers op de taart wilde we de huidige pagina in het menu een kleurtje geven. Dit werkt anders dan we gewend waren dus daar moesten we nog wat aandacht aan besteden. Uiteindelijk hebben we op het internet een oplossing gevonden hiervoor. In de server omgeving geef je een variable mee. `response.render('teams', {...data, active: '/teams'});` Je zegt hier; Het variabel teams is **active**. In de EJS doe je dan dit: `<button class="menu-button<% if(active == '/teams' ) { %> active-page<% } %>">` Als teams **active** is dan geef je een speciale class mee. In de CSS kan je die class dan opmaken zodat je alleen het element die de active-page class heeft opmaakt.
-## Testen
 
 ## Integreren
+We hebben in één branch gewerkt. Omdat we meestal allemaal in een eigen partial werkte ging dit met weinig merge conflicten. GitHub zorgt er dus voor dat we onze code op één plek kunnen zetten. Doormiddel van Cyclic kunnen we de server omgeving runnen en een live versie van ons project publiceren. 
+
+## Testen
 
 ![image](https://user-images.githubusercontent.com/60781257/234695708-a39c1ead-9a30-4be7-a1e3-b39f725bb977.png)
 
