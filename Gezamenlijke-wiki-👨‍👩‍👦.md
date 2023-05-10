@@ -18,11 +18,6 @@ Voor deze sprint hebben wij gezamenlijk een teamcanvas ingevuld. We hebben hierd
 
 ![ultitvv-42](https://github.com/sannevanseeventer/the-web-is-for-everyone-interactive-functionality/assets/112857444/216eae78-5006-42fb-9b90-aa669315239a)
 
-### Inspiratie
-<img width="871" alt="image" src="https://user-images.githubusercontent.com/112857190/232467729-9414d66e-d0e0-46ee-91a4-79bc063b1785.png">
-<img width="869" alt="image" src="https://user-images.githubusercontent.com/112857190/233025978-de97fb36-0e96-44bb-95cd-0dc096ddabcb.png">
-<img width="744" alt="Screenshot 2023-04-19 at 11 39 21" src="https://user-images.githubusercontent.com/60781257/233035551-176a58c0-627a-46ae-8b2c-0a1ffc1d2544.png">
-
 ## Ontwerpen
 ### Ontwerpfase 1
 
