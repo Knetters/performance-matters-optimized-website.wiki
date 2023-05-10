@@ -16,7 +16,10 @@
 
 ## Bouwen
 ### Layout
+Het bouwen begon met het maken van de layout die in de ontwerp fase ontworpen was. We hebben er voor gekozen om de pagina te splitsen in een sidebar en een main gedeelte. In de main zit het grid van de pagina.
 <img width="1440" alt="Screenshot 2023-04-21 at 12 50 09" src="https://user-images.githubusercontent.com/60781257/233618274-9379e605-6080-491c-ac4d-a7e6c28f09a6.png">
+
+
 
 ## Testen
 
