@@ -29,7 +29,17 @@ Hier is te zien hoe de layout er in het begin uit zag:
 
 Het grid is in de loop van de tijd wel een beetje veranderd. Zo hebben we nu een ander ontwerp voor de grote score en de plaatjes van de teams. We hebben uiteindelijk de taken verdeeld zodat iedereen tenminste twee partials kon gaan maken voor in het grid. Dit werkte goed omdat je een eigen bestand had waar je in kon werken en je wist dan ook precies wat je te doen stond. 
 
+### Data
+We hebben met verschillende data gewerkt. We konden niet genoeg data uit de rest API halen dus we hebben de losse JSON bestanden gebruikt. Die waren aan het begin van de vorige sprint geleverd. Hier stond data in over de wedstrijd en over de spelers die in de wedstrijd speelde met een puntentelling. Dat had de rest API allemaal niet. Alleen om spelers te posten was het nodig om de rest API te gebruiken.
 
+Omdat we met meerdere API's toemaken hadden hebben we een stukje code hergebruikt uit het vorige project van Ulti.TV.
+```
+// Wait for all the data to load and map it.
+const [data1, data2, data3, data4, data5] = await Promise.all(urls.map(fetchJson));
+// Combine the url into one data type to send in the view.
+const data = {data1, data2, data3, data4, data5};
+```
+Op deze manier kan je meerdere API's gebruiken en wacht de server tot dat alle data geladen is voordat die wordt meegestuurd naar de view.
 ## Testen
 
 ## Integreren
