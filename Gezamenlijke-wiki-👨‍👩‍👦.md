@@ -59,6 +59,8 @@ De onderstaande ideeën zijn daaruit gekomen en hiermee zijn wij uiteindelijk de
 
 <img width="1005" alt="Schermafbeelding 2023-05-10 om 11 59 48" src="https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/202761e6-9d86-44da-9f6c-1feaf9faa4d6">
 
+Tijdens het ontwerpen hebben we bepaalde afspraken gemaakt. Zo schrijven we een button voluit in een class in de plaats van btn. We gebruiken sections in de plaats van articles en we hebben kleuren afgesproken met elkaar. Dit hebben we vast gelegd in een [living styleguide](https://rich-gray-barnacle-slip.cyclic.app/styleguide). Hiermee kunnen we directe code kopiëren voor de website en is het voor iedereen duidelijk.
+
 ## Bouwen
 ### Layout
 Het bouwen begon met het maken van de layout die in de ontwerp fase ontworpen was. We hebben er voor gekozen om de pagina te splitsen in een sidebar en een main gedeelte. In de main zit het grid van de pagina. Elk onderdeel van het grid is een partial zodat je uiteindelijk geen groot document krijgt. 
@@ -108,5 +110,7 @@ De vorm van de partial met de score er in is anders dan de rest van de partials.
 
 ## Integreren
 We hebben in één branch gewerkt. Omdat we meestal allemaal in een eigen partial werkte ging dit met weinig merge conflicten. GitHub zorgt er dus voor dat we onze code op één plek kunnen zetten. Doormiddel van Cyclic kunnen we de server omgeving runnen en een live versie van ons project publiceren.
+
+## Performance 
 
 ![image](https://user-images.githubusercontent.com/60781257/234695708-a39c1ead-9a30-4be7-a1e3-b39f725bb977.png)
