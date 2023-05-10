@@ -48,7 +48,9 @@ const [newData1, newData2, newData3, newData4, newData5] = await Promise.all(url
 const newData = { data1: newData1, data2: newData2, data3: newData3, data4: newData4, data5: newData5 };
 ```
 
-In de /teams route haal je dan nog eens de nieuwe data op en zo komt de nieuwe speler ondanks het delay van de API toch in de view te staan.
+In de /teams route haal je dan nog eens de nieuwe data op en zo komt de nieuwe speler ondanks het delay van de API toch in de view te staan. 
+
+
 ## Testen
 
 ## Integreren
