@@ -27,7 +27,7 @@ Zo ziet het er uit in het grid:
 Hier is te zien hoe de layout er in het begin uit zag:
 <img width="1440" alt="Screenshot 2023-04-21 at 12 50 09" src="https://user-images.githubusercontent.com/60781257/233618274-9379e605-6080-491c-ac4d-a7e6c28f09a6.png">
 
-Het grid is in de loop van de tijd wel een beetje veranderd. Zo hebben we nu een ander ontwerp voor de grote score en de plaatjes van de teams.
+Het grid is in de loop van de tijd wel een beetje veranderd. Zo hebben we nu een ander ontwerp voor de grote score en de plaatjes van de teams. We hebben uiteindelijk de taken verdeeld zodat iedereen tenminste twee partials kon gaan maken voor in het grid. Dit werkte goed omdat je een eigen bestand had waar je in kon werken en je wist dan ook precies wat je te doen stond. 
 
 
 ## Testen
