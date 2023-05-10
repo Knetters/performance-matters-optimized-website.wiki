@@ -50,7 +50,8 @@ const newData = { data1: newData1, data2: newData2, data3: newData3, data4: newD
 
 In de /teams route haal je dan nog eens de nieuwe data op en zo komt de nieuwe speler ondanks het delay van de API toch in de view te staan. 
 
-
+### Neppe data
+In de teams pagina zit een hoop neppe data. Dingen zoals de win-loss ratio en de games played is nep en komt niet uit de API. Toch dachten we wel dat het leuk zal zijn als deze informatie beschikbaar was en dat er dan plek voor was. Het maakt de pagina voller en zorgt voor een completer geheel.
 ## Testen
 
 ## Integreren
