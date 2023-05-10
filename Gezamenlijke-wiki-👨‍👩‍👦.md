@@ -24,13 +24,45 @@ Voor deze sprint hebben wij gezamenlijk een teamcanvas ingevuld. We hebben hierd
 <img width="744" alt="Screenshot 2023-04-19 at 11 39 21" src="https://user-images.githubusercontent.com/60781257/233035551-176a58c0-627a-46ae-8b2c-0a1ffc1d2544.png">
 
 ## Ontwerpen
-### Firma ontwerp mengsel
-<img width="811" alt="Schermafbeelding 2023-04-21 om 10 49 19" src="https://user-images.githubusercontent.com/112857444/233591463-d92687f7-ced2-47d4-a38e-6fd2e1042a5d.png">
+### Ontwerpfase 1
 
-<img width="691" alt="Schermafbeelding 2023-04-25 om 15 45 37" src="https://user-images.githubusercontent.com/112857444/234296694-a4518045-213d-460e-8884-3444c51b2dec.png">
+#### Inspiratie
+Omdat Sanne nieuw was in dit project hebben wij als team besloten om een nieuw dashboard te ontwerpen. We hebben hiervoor eerst inspiratie op gedaan. De onderstaande twee dashboards vonden wij als team erg overzichtelijk en een fijne uitstraling hebben. 
+ 
+<br>
 
-<img width="682" alt="Schermafbeelding 2023-04-25 om 15 45 27" src="https://user-images.githubusercontent.com/112857444/234296712-e85e0f74-b273-4385-9ef3-bc79bbcc8788.png">
+![inspi](https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/aeddb45a-9cae-4aff-bb16-a12ce8e068a1)
 
+Milan en Thomas hadden allebei al eerder een dashboard ontworpen voor deze opdrachtgever en Sanne heeft geprobeerd om van beide designs iets mee te nemen. De onderstaande twee dashboards zijn gemaakt door Milan en Thomas in een eerdere sprint. 
+
+<br>
+
+![milanthoma](https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/bf373b3f-d76f-4fbe-841a-29f184b89ad2)
+
+#### Schetsen
+Sanne heeft zich uiteindelijk grotendeels bezig gehouden met het design en heeft hier een eerste schets van gemaakt. Zij is vervolgens verder gegaan in Figma om het ontwerp te realiseren. Onderstaand een snelle schets. 
+
+<br>
+
+![ultitv-43](https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/e7bdae56-ca55-40fd-b253-4e70e214600b)
+
+#### Figma
+Onderstaand de eerste schetsen en opzetten van het dashboard gemaakt in Figma. Er waren meerdere designs gemaakt zodat we konden kiezen. Het laatste design was uiteindelijk degene waar we mee verder gingen.  
+
+<br>
+<br>
+
+<img width="1011" alt="Schermafbeelding 2023-05-10 om 11 19 23" src="https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/e2ebb530-4a18-440d-a223-888c351ec992">
+
+### Ontwerpfase 2
+
+Uiteindelijk kwamen we in de bouwfase erachter dat we iets te weinig ruimte hadden voor alle spelers. We hebben er daarom voor gekozen om opnieuw te kijken naar het ontwerp, om meer ruimte te creëren. 
+
+De onderstaande ideeën zijn daaruit gekomen en hiermee zijn wij uiteindelijk de bouwfase opnieuw in gegaan. We hebben gelijk ook een versie in darkmode ontworpen. 
+
+<br>
+
+<img width="1005" alt="Schermafbeelding 2023-05-10 om 11 59 48" src="https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/202761e6-9d86-44da-9f6c-1feaf9faa4d6">
 
 ## Bouwen
 ### Layout
