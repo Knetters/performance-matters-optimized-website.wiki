@@ -52,6 +52,9 @@ In de /teams route haal je dan nog eens de nieuwe data op en zo komt de nieuwe s
 
 ### Neppe data
 In de teams pagina zit een hoop neppe data. Dingen zoals de win-loss ratio en de games played is nep en komt niet uit de API. Toch dachten we wel dat het leuk zal zijn als deze informatie beschikbaar was en dat er dan plek voor was. Het maakt de pagina voller en zorgt voor een completer geheel.
+
+### Active page
+Als kers op de taart wilde we de huidige pagina in het menu een kleurtje geven. Dit werkt anders dan we gewend waren dus daar moesten we nog wat aandacht aan besteden. Uiteindelijk hebben we op het internet een oplossing gevonden hiervoor. In de server omgeving geef je een variable mee. `response.render('teams', {...data, active: '/teams'});` Je zegt hier; Het variabel teams is **active**. In de EJS doe je dan dit: `<button class="menu-button<% if(active == '/teams' ) { %> active-page<% } %>">` Als teams **active** is dan geef je een speciale class mee. In de CSS kan je die class dan opmaken zodat je alleen het element die de active-page class heeft opmaakt.
 ## Testen
 
 ## Integreren
