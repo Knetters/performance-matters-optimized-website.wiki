@@ -26,20 +26,23 @@ Omdat Sanne nieuw was in dit project hebben wij als team besloten om een nieuw d
  
 <br>
 
-![inspi](https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/aeddb45a-9cae-4aff-bb16-a12ce8e068a1)
+![inspi](https://github.com/Knetters/performance-matters-optimized-website/assets/112857444/e9fd9e3c-f7cc-469b-80c4-3701e6da036d)
+
 
 Milan en Thomas hadden allebei al eerder een dashboard ontworpen voor deze opdrachtgever en Sanne heeft geprobeerd om van beide designs iets mee te nemen. De onderstaande twee dashboards zijn gemaakt door Milan en Thomas in een eerdere sprint. 
 
 <br>
 
-![milanthoma](https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/bf373b3f-d76f-4fbe-841a-29f184b89ad2)
+![milanthoma](https://github.com/Knetters/performance-matters-optimized-website/assets/112857444/3f1284be-60fa-4a40-9e17-f5a8b0ed4666)
+
 
 #### Schetsen
 Sanne heeft zich uiteindelijk grotendeels bezig gehouden met het design en heeft hier een eerste schets van gemaakt. Zij is vervolgens verder gegaan in Figma om het ontwerp te realiseren. Onderstaand een snelle schets. 
 
 <br>
 
-![ultitv-43](https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/e7bdae56-ca55-40fd-b253-4e70e214600b)
+![ultitv-43](https://github.com/Knetters/performance-matters-optimized-website/assets/112857444/b36d20b5-644f-45c8-beb9-16c8faae09cd)
+
 
 #### Figma
 Onderstaand de eerste schetsen en opzetten van het dashboard gemaakt in Figma. Er waren meerdere designs gemaakt zodat we konden kiezen. Het laatste design was uiteindelijk degene waar we mee verder gingen.  
@@ -47,7 +50,9 @@ Onderstaand de eerste schetsen en opzetten van het dashboard gemaakt in Figma. E
 <br>
 <br>
 
-<img width="1011" alt="Schermafbeelding 2023-05-10 om 11 19 23" src="https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/e2ebb530-4a18-440d-a223-888c351ec992">
+<img width="1011" alt="Schermafbeelding 2023-05-10 om 11 19 23" src="https://github.com/Knetters/performance-matters-optimized-website/assets/112857444/5dfb5837-4fd3-4011-818d-8c459e007a3e">
+
+
 
 ### Ontwerpfase 2
 
@@ -57,7 +62,8 @@ De onderstaande ideeën zijn daaruit gekomen en hiermee zijn wij uiteindelijk de
 
 <br>
 
-<img width="1005" alt="Schermafbeelding 2023-05-10 om 11 59 48" src="https://github.com/sannevanseeventer/performance-matters-optimized-website/assets/112857444/202761e6-9d86-44da-9f6c-1feaf9faa4d6">
+<img width="1005" alt="Schermafbeelding 2023-05-10 om 11 59 48" src="https://github.com/Knetters/performance-matters-optimized-website/assets/112857444/59baa82c-0fcb-45d8-8574-95310fb6c7eb">
+
 
 ### Living styleguide
 Tijdens het ontwerpen hebben we bepaalde afspraken gemaakt. Zo schrijven we een button voluit in een class in de plaats van btn. We gebruiken sections in de plaats van articles en we hebben kleuren afgesproken met elkaar. Dit hebben we vast gelegd in een [living styleguide](https://rich-gray-barnacle-slip.cyclic.app/styleguide). Hiermee kunnen we directe code kopiëren voor de website en is het voor iedereen duidelijk.
