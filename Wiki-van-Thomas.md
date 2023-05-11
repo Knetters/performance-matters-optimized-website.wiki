@@ -4,8 +4,14 @@ Sanne, Milan en ik hebben tijdens de start van het project meteen de rollen verd
 We moesten wel even bedenken hoe we het gingen aanpakken. Milan en ik hadden al in een eerdere sprint aan deze opdrachtgever gewerkt maar Sanne was nieuw in het team. We hebben besloten helemaal overnieuw te beginnen. We hebben van beide projecten goede aspecten meegenomen die in het ontwerp verder doorgevoerd in een nieuw jasje. 
 
 ## Ontwerpen
+Het was niet mijn taak om te gaan ontwerpen. Sanne heeft een aantal schitterende [ontwerpen](https://github.com/Knetters/performance-matters-optimized-website/wiki/Gezamenlijke-wiki-%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6#figma) gemaakt waar we als team heel blij mee waren. We hebben er een uitgekozen en we zijn daar op door gaan werken.
+
+Toen ik met de teams pagina bezig was had ik daar geen ontwerp voor. Omdat we al een begin gemaakt hadden aan de living styleguide kon ik wel een goed beeld krijgen van de toekomstige styling van de teams pagina. In een paar van de ontwerpen van de index pagina stonden blokken met statistieken. Ik had wat inspiratie opgedaan van de andere ontwerpen en toen ben ik ook gaan ontwerpen. [Hier](https://rich-gray-barnacle-slip.cyclic.app/teams) is te zien hoe het er uit ziet en je kan er uit terug zien dat het met de zelfde ontwerp keuzes gemaakt is als de index pagina.
 
 ## Bouwen
+Ik vond het bouwen heel leuk deze sprint. Omdat Milan en ik al een dashboard gemaakt hadden hoefde we niet voor alles het wiel opnieuw uit te vinden. Dit zorgde er voor dat we snel aan de slag konden gaan aan de dingen die we graag wilde hebben. We konden ons meer focussen op de feedback die we gekregen hadden afgelopen sprint en we hadden natuurlijk de ruimte om een goed na te denken over proformance.
+
+Ik heb een laad state gemaakt op de website zodat de gebruiker een idee heeft dat de server nog bezig is wanneer er data nog niet ingeladen is.
 
 ## Testen
 
