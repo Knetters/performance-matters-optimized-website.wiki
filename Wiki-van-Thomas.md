@@ -11,8 +11,32 @@ Toen ik met de teams pagina bezig was had ik daar geen ontwerp voor. Omdat we al
 ## Bouwen
 Ik vond het bouwen heel leuk deze sprint. Omdat Milan en ik al een dashboard gemaakt hadden hoefde we niet voor alles het wiel opnieuw uit te vinden. Dit zorgde er voor dat we snel aan de slag konden gaan aan de dingen die we graag wilde hebben. We konden ons meer focussen op de feedback die we gekregen hadden afgelopen sprint en we hadden natuurlijk de ruimte om een goed na te denken over proformance.
 
-Ik heb een laad state gemaakt op de website zodat de gebruiker een idee heeft dat de server nog bezig is wanneer er data nog niet ingeladen is.
+Het bouwen begon met het maken van de layout die in de ontwerp fase ontworpen was. We hebben er voor gekozen om de pagina te splitsen in een sidebar en een main gedeelte. In de main zit het grid van de pagina. Elk onderdeel van het grid is een partial zodat je uiteindelijk geen groot document krijgt. 
 
+Zo ziet het er uit in het grid:
+```
+<section class="title-bar">
+    <%- include('./partials/gameTitle') %>
+</section>
+```
+
+Ik heb een laad state gemaakt op de website zodat de gebruiker een idee heeft dat de server nog bezig is wanneer er data nog niet ingeladen is. Ik heb een overlay gemaakt in de ejs:
+```
+<div id="loading" class="loading-screen">
+      <img src="/static/img/frisbee.webp">
+</div>
+```
+Doormiddel van client side JavaScript heb ik dit element kunnen tonen tot dat de content op de pagina volledig geladen is:
+```
+// Loading screen
+window.addEventListener('load', function () {
+    const loadingPage = document.querySelector('#loading');
+    loadingPage.style.display = 'none';
+});
+```
+Daarnaast is het ook nog eens een frisbee die rond draaid. Hoe leuk is dat!
+
+Tijdens het posten 
 ## Testen
 
 ## Integreren
