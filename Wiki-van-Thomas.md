@@ -36,7 +36,17 @@ window.addEventListener('load', function () {
 ```
 Daarnaast is het ook nog eens een frisbee die rond draaid. Hoe leuk is dat!
 
-Tijdens het posten 
+Tijdens het posten was er iets nieuw in de rest API bijgekomen. Je had nu ook de optie om een plaatje toe te voegen. De post route moest dus een klein beetje worden aangepast. Dit was echt heel snel opgelost. Het was wel lastig om de nieuwe data zichtbaar te krijgen wanneer er gepost werd. Ik heb veel geprobeerd en uiteindelijk ben ik tot een oplossing gekomen.
+
+```
+// Fetch the updated data from the API
+const [newData1, newData2, newData3, newData4, newData5] = await Promise.all(urls.map(fetchJson));
+const newData = { data1: newData1, data2: newData2, data3: newData3, data4: newData4, data5: newData5 };
+```
+In de /teams route haal je dan nog eens de nieuwe data op en zo komt de nieuwe speler ondanks het delay van de API toch in de view te staan.
+
 ## Testen
+Tijdens het posten is er een hoop getest. In eerste instantie kwam de nieuwe data niet goed binnen. Ook moest je alle data die gevraagd wordt pushen. Ook als je die data niet wil opslaan. Voor het toevoegen van een speler heb je niet altijd een vraag en een antwoord als je alleen maar een nieuwe speler wil toevoegen.
 
 ## Integreren
+We hebben in één branch gewerkt. Omdat we meestal allemaal in een eigen partial werkte ging dit met weinig merge conflicten. GitHub zorgt er dus voor dat we onze code op één plek kunnen zetten. Doormiddel van Cyclic kunnen we de server omgeving runnen en een live versie van ons project publiceren.
