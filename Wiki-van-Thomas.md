@@ -20,6 +20,7 @@ Zo ziet het er uit in het grid:
 </section>
 ```
 
+### Laadscherm
 Ik heb een laad state gemaakt op de website zodat de gebruiker een idee heeft dat de server nog bezig is wanneer er data nog niet ingeladen is. Ik heb een overlay gemaakt in de ejs:
 ```
 <div id="loading" class="loading-screen">
